@@ -3,7 +3,7 @@
 ![](https://img.shields.io/github/contributors/timburr1/trees)
 ![](https://img.shields.io/github/last-commit/timburr1/trees)
 
-Trees is a Forest-style focus timer with no ads, no accounts, and no multiplayer: start a timer, a tree grows, leave and it dies. It is a React + Vite + TypeScript PWA deployed as a static site to Azure Static Web Apps (free tier). The architecture lives in `docs/design.md`.
+[Trees](https://white-ocean-0e5fe2410.4.azurestaticapps.net/) is a Forest-style focus timer with no ads, no accounts, and no multiplayer: start a timer, a tree grows, leave and it dies. It is a React + Vite + TypeScript PWA deployed as a static site to Azure Static Web Apps (free tier). The architecture lives in `docs/design.md`.
 
 ```bash
 npm install
